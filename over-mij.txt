@@ -3,3 +3,4 @@ ik ben aan het ondekken hoe GitHub werkt.
 ik zou het leuk vinden om later zelf apps en websites te kunnen bouwen door gebruik te maken van GitHub en ai modellen.
 mijn doel is dus om uiteindelijk apps en websites te kunnen bouwen.
 Ik kan mijn GitHub-project nu aanpassen via VS Code!
+Dit project wordt lokaal beheerd via VS Code en GitHub.
